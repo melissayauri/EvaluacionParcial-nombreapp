@@ -2,6 +2,7 @@
 Link de la evaluacion: https://www.figma.com/design/0r2bL9nZNVjto0vhgevC2x/Tarea?node-id=0-1&t=jtSgp7zKWGknQGQG-1
 
 Objetivo: Implemetar la aplicacion, en el cual todos tienen diferentes casos.
+Explicar detalladamente
 
 1. Colocar el titulo de tu app
 2. Colocar un descripcion de la app
@@ -19,4 +20,4 @@ Objetivo: Implemetar la aplicacion, en el cual todos tienen diferentes casos.
 8. En widget cambiar color
 9. En botones cambiar el color del boton y el color del texto
 10. si quieren colocar un titulo hacerlo con un solo # y si desean subtitulo con ##
-- 
+
