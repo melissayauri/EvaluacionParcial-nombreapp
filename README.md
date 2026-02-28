@@ -18,5 +18,5 @@ Objetivo: Implemetar la aplicacion, en el cual todos tienen diferentes casos.
 7. Se debe cambiar en textos el color y tamaño segun convenga
 8. En widget cambiar color
 9. En botones cambiar el color del boton y el color del texto
-
+10. si quieren colocar un titulo hacerlo con un solo # y si desean subtitulo con ##
 - 
